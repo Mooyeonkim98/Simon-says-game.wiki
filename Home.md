@@ -4,7 +4,8 @@ schematic: https://imageshack.com/a/img924/1526/qJeTUL.png
 
 Parts list: https://files.acrobat.com/a/preview/3d32acbd-9101-4a65-a570-cf09a83b86a4
 
-`#define NOTE_C5  523 
+`
+#define NOTE_C5  523 
 #define NOTE_D5  587
 #define NOTE_F5  698
 #define NOTE_G5  784
@@ -142,5 +143,6 @@ void loop(){
   } 
   
   delay(2000);
-}`
+}
+`
 
