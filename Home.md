@@ -91,7 +91,7 @@ void loop(){
     
     delay(1000); // delay for distinguish the sound
   }
-  //
+  
   for(int i=0; i<rounds; i++){//user input
     while(!digitalRead(Rbtn)&&!digitalRead(Gbtn)&&!digitalRead(Bbtn)); //wait for switch input
     if(digitalRead(Rbtn)){  //When the red button is pressed
